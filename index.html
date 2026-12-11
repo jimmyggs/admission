@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computer Institute Admission Form</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #1e1e2f, #2b2b5e);
+      color: white;
+      font-family: 'Poppins', Arial, sans-serif;
+      padding: 20px;
+      min-height: 100vh;
+    }
+    h1 {
+      color: #4da6ff;
+      text-align: center;
+      font-weight: 600;
+    }
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 6px;
+      border: none;
+      font-size: 16px;
+      font-family: 'Poppins', Arial, sans-serif;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      background-color: #4da6ff;
+      color: white;
+      font-size: 18px;
+      font-family: 'Poppins', Arial, sans-serif;
+      border: none;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Computer Institute Admission Form</h1>
+  <form action="https://formspree.io/f/xyejezyn" method="POST">
+    <label>Full Name</label>
+    <input type="text" name="name" placeholder="Enter your name" required>
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone" placeholder="Enter your phone number" required>
+
+    <label>Email</label>
+    <input type="email" name="email" placeholder="Enter your email" required>
+
+    <label>Course</label>
+    <select name="course">
+      <option>Basic Computer</option>
+      <option>Web Design</option>
+      <option>Python Programming</option>
+      <option>MS Office</option>
+      <option>Graphic Design</option>
+      <option>Tally and Accounting</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
